@@ -1,0 +1,9 @@
+.env
+.env.*
+secrets.yml
+*.pem
+*.key
+*.retry
+.venv/
+__pycache__/
+collections/ansible_collections/

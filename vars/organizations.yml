@@ -1,0 +1,4 @@
+---
+awx_organizations:
+  - name: Homelab
+    description: Homelab infrastructure and network automation

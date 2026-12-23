@@ -1,0 +1,2 @@
+[awsservers]
+awxhost ansible_host=192.168.3.66 ansible_user=kristof ansible_password=toor

@@ -1,0 +1,11 @@
+---
+- name: Configure AWX organizations
+  awx.awx.organization:
+    name: "{{ item.name }}"
+    description: "{{ item.description }}"
+    state: present
+
+  loop: "{{ awx_organizations }}"
+
+  loop_control:
+    label: "{{ item.name }}"

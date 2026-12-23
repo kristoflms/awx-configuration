@@ -1,0 +1,15 @@
+---
+- name: Configure AWX infrastructure
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - ../vars/organizations.yml
+
+  tasks:
+    - name: Configure organizations
+      ansible.builtin.import_tasks:
+        file: ../tasks/organizations.yml
+      tags:
+        - organizations
